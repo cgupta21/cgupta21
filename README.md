@@ -75,7 +75,7 @@ Browser-based file compression toolkit for PDF documents, raster images, native 
 Local-first universal file converter supporting images, documents, spreadsheets, data, audio, video, archives, fonts, and ebooks with runtime capability gating, layout-preserving DOCX-to-PDF conversion, batch ZIP export, and offline PWA functionality.
 
 - **Primary Technologies:** `TypeScript` `React` `Vite` `WebCodecs` `Vitest` `Playwright`
-- **Links:** [Source Code](https://github.com/cgupta21/prismex)
+- **Links:** [Source Code](https://github.com/cgupta21/prismex) · [Live Demo](https://prismex.pages.dev/)
 
 ### 05. Arsenic `Stable`
 
@@ -90,16 +90,6 @@ Browser-based 3D open-world driving, flight, and exploration game set in a coast
 
 - **Primary Technologies:** `JavaScript` `WebGL` `HTML5` `CSS3` `GitHub Pages`
 - **Links:** [Source Code](https://github.com/cgupta21/UNBOUND) · [Live Demo](https://cgupta21.github.io/UNBOUND/)
-
----
-
-## Other Projects
-
-- **[Vestigraid](https://github.com/cgupta21/Vestigraid)** ([Live Demo](https://vestigraid.netlify.app/)) — Tactical 2D time-loop action-puzzle game built with JavaScript ES modules and HTML5 Canvas across 24 cases.
-- **[DevForge](https://github.com/cgupta21/devforge)** ([Live Demo](https://devforge-tools.pages.dev)) — Privacy-first, client-side developer utility platform built with native Web standards, Web Workers, Web Crypto, and Vite.
-- **[Lorry.fm](https://github.com/cgupta21/lorry-fm)** ([Live Demo](https://lorry-fm.vercel.app/)) — Single-page highway music player inspired by Indian lorry culture, built with HTML5, CSS3, and vanilla JavaScript.
-- **[MiniCookbookApp](https://github.com/cgupta21/MiniCookbookApp)** — Native Android recipe management application built with Java, Android Studio, and SQLite.
-- **[Mysuru Dasara 2025](https://github.com/cgupta21/mysuru-dasara-2025)** ([Live Demo](https://mysurudasara2k25.netlify.app/)) — Responsive cultural heritage website showcasing Mysuru Dasara 2025 events, schedules, and traditions.
 
 ---
 
