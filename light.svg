@@ -1080,53 +1080,56 @@
 <rect x="1058" y="68" width="88" height="22" rx="11" fill="#EF4444" fill-opacity=".14" stroke="#EF4444" stroke-opacity=".6"/><circle cx="1075" cy="79" r="4" fill="#EF4444"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle><text x="1087" y="83" font-size="12" fill="#EF4444" textLength="46" lengthAdjust="spacingAndGlyphs">LIVE</text>
 <rect x="504" y="106" width="107.6" height="28" rx="14" fill="#059669"/><text x="520" y="125" font-size="14" font-weight="700" fill="#FFFFFF" textLength="75.6" lengthAdjust="spacingAndGlyphs">@cgupta21</text>
 <text x="504" y="168" font-size="14" fill="#475569" textLength="58.8" lengthAdjust="spacingAndGlyphs">Subject</text>
-<text x="571.2" y="168" font-size="14" fill="#94A3B8" textLength="403.2" lengthAdjust="spacing">................................................</text>
+<text x="571.2" y="168" font-size="14" fill="#94A3B8" textLength="394.8" lengthAdjust="spacing">...............................................</text>
 <text x="986.4" y="168" font-size="14" fill="#0F172A" textLength="159.6" lengthAdjust="spacingAndGlyphs">Chandan Kumar Gupta</text>
-<text x="504" y="191" font-size="14" fill="#475569" textLength="33.6" lengthAdjust="spacingAndGlyphs">Role</text>
-<text x="546.0" y="191" font-size="14" fill="#94A3B8" textLength="302.4" lengthAdjust="spacing">....................................</text>
-<text x="860.4" y="191" font-size="14" fill="#0F172A" textLength="285.6" lengthAdjust="spacingAndGlyphs">Integrated MCA Student · Developer</text>
-<text x="504" y="214" font-size="14" fill="#475569" textLength="50.4" lengthAdjust="spacingAndGlyphs">Origin</text>
-<text x="562.8" y="214" font-size="14" fill="#94A3B8" textLength="462.0" lengthAdjust="spacing">.......................................................</text>
-<text x="1036.8" y="214" font-size="14" fill="#0F172A" textLength="109.2" lengthAdjust="spacingAndGlyphs">Mysuru, India</text>
-<text x="504" y="237" font-size="14" fill="#475569" textLength="75.6" lengthAdjust="spacingAndGlyphs">Education</text>
-<text x="588.0" y="237" font-size="14" fill="#94A3B8" textLength="428.4" lengthAdjust="spacing">...................................................</text>
-<text x="1028.4" y="237" font-size="14" fill="#0F172A" textLength="117.6" lengthAdjust="spacingAndGlyphs">Integrated MCA</text>
-<text x="504" y="260" font-size="14" fill="#475569" textLength="50.4" lengthAdjust="spacingAndGlyphs">Status</text>
-<text x="562.8" y="260" font-size="14" fill="#94A3B8" textLength="336.0" lengthAdjust="spacing">........................................</text>
-<text x="910.8" y="260" font-size="14" fill="#0F172A" textLength="235.2" lengthAdjust="spacingAndGlyphs">Building Projects + Learning</text>
-<text x="504" y="283" font-size="14" fill="#475569" textLength="75.6" lengthAdjust="spacingAndGlyphs">ToolChain</text>
-<text x="588.0" y="283" font-size="14" fill="#94A3B8" textLength="193.2" lengthAdjust="spacing">.......................</text>
-<text x="793.2" y="283" font-size="14" fill="#0F172A" textLength="352.8" lengthAdjust="spacingAndGlyphs">Antigravity · Git · GitHub · Android Studio</text>
-<text x="504" y="318" font-size="14" fill="#475569" textLength="75.6" lengthAdjust="spacingAndGlyphs">Core.Lang</text>
-<text x="588.0" y="318" font-size="14" fill="#94A3B8" textLength="218.4" lengthAdjust="spacing">..........................</text>
-<text x="818.4" y="318" font-size="14" fill="#0F172A" textLength="327.6" lengthAdjust="spacingAndGlyphs">Java · JavaScript · Python · HTML · CSS</text>
-<text x="504" y="341" font-size="14" fill="#475569" textLength="109.2" lengthAdjust="spacingAndGlyphs">Core.Frontend</text>
-<text x="621.6" y="341" font-size="14" fill="#94A3B8" textLength="252.0" lengthAdjust="spacing">..............................</text>
-<text x="885.6" y="341" font-size="14" fill="#0F172A" textLength="260.4" lengthAdjust="spacingAndGlyphs">React · HTML · CSS · JavaScript</text>
-<text x="504" y="364" font-size="14" fill="#475569" textLength="100.8" lengthAdjust="spacingAndGlyphs">Core.Backend</text>
-<text x="613.2" y="364" font-size="14" fill="#94A3B8" textLength="352.8" lengthAdjust="spacing">..........................................</text>
-<text x="978.0" y="364" font-size="14" fill="#0F172A" textLength="168.0" lengthAdjust="spacingAndGlyphs">Node.js · Express.js</text>
-<text x="504" y="387" font-size="14" fill="#475569" textLength="109.2" lengthAdjust="spacingAndGlyphs">Core.Database</text>
-<text x="621.6" y="387" font-size="14" fill="#94A3B8" textLength="310.8" lengthAdjust="spacing">.....................................</text>
-<text x="944.4" y="387" font-size="14" fill="#0F172A" textLength="201.6" lengthAdjust="spacingAndGlyphs">MongoDB · MySQL · SQLite</text>
-<text x="504" y="410" font-size="14" fill="#475569" textLength="84.0" lengthAdjust="spacingAndGlyphs">Core.Infra</text>
-<text x="596.4" y="410" font-size="14" fill="#94A3B8" textLength="218.4" lengthAdjust="spacing">..........................</text>
-<text x="826.8" y="410" font-size="14" fill="#0F172A" textLength="319.2" lengthAdjust="spacingAndGlyphs">Git · GitHub · Vercel · GitHub Actions</text>
-<text x="504" y="445" font-size="14" fill="#475569" textLength="75.6" lengthAdjust="spacingAndGlyphs">Grid.Mail</text>
-<text x="588.0" y="445" font-size="14" fill="#94A3B8" textLength="327.6" lengthAdjust="spacing">.......................................</text>
-<text x="927.6" y="445" font-size="14" fill="#0F172A" textLength="218.4" lengthAdjust="spacingAndGlyphs">guptachandan2690@gmail.com</text>
-<text x="504" y="468" font-size="14" fill="#475569" textLength="117.6" lengthAdjust="spacingAndGlyphs">Grid.Portfolio</text>
-<text x="630.0" y="468" font-size="14" fill="#94A3B8" textLength="411.6" lengthAdjust="spacing">.................................................</text>
-<text x="1053.6" y="468" font-size="14" fill="#0F172A" textLength="92.4" lengthAdjust="spacingAndGlyphs">coming soon</text>
-<text x="504" y="491" font-size="14" fill="#475569" textLength="109.2" lengthAdjust="spacingAndGlyphs">Grid.LinkedIn</text>
-<text x="621.6" y="491" font-size="14" fill="#94A3B8" textLength="319.2" lengthAdjust="spacing">......................................</text>
-<text x="952.8" y="491" font-size="14" fill="#0F172A" textLength="193.2" lengthAdjust="spacingAndGlyphs">chandan-gupta-4aa37931b</text>
-<text x="504" y="514" font-size="14" fill="#475569" textLength="92.4" lengthAdjust="spacingAndGlyphs">Grid.GitHub</text>
-<text x="604.8" y="514" font-size="14" fill="#94A3B8" textLength="369.6" lengthAdjust="spacing">............................................</text>
-<text x="986.4" y="514" font-size="14" fill="#0F172A" textLength="159.6" lengthAdjust="spacingAndGlyphs">github.com/cgupta21</text>
-<text x="504" y="537" font-size="14" fill="#475569" textLength="117.6" lengthAdjust="spacingAndGlyphs">Grid.Instagram</text>
-<text x="630.0" y="537" font-size="14" fill="#94A3B8" textLength="420.0" lengthAdjust="spacing">..................................................</text>
-<text x="1062.0" y="537" font-size="14" fill="#0F172A" textLength="84.0" lengthAdjust="spacingAndGlyphs">@cgupta.21</text>
+<text x="504" y="190" font-size="14" fill="#475569" textLength="33.6" lengthAdjust="spacingAndGlyphs">Role</text>
+<text x="546.0" y="190" font-size="14" fill="#94A3B8" textLength="201.6" lengthAdjust="spacing">........................</text>
+<text x="768.0" y="190" font-size="14" fill="#0F172A" textLength="378.0" lengthAdjust="spacingAndGlyphs">Integrated MCA Student · Full-Stack Developer</text>
+<text x="504" y="212" font-size="14" fill="#475569" textLength="50.4" lengthAdjust="spacingAndGlyphs">Origin</text>
+<text x="562.8" y="212" font-size="14" fill="#94A3B8" textLength="453.6" lengthAdjust="spacing">......................................................</text>
+<text x="1036.8" y="212" font-size="14" fill="#0F172A" textLength="109.2" lengthAdjust="spacingAndGlyphs">Mysuru, India</text>
+<text x="504" y="234" font-size="14" fill="#475569" textLength="75.6" lengthAdjust="spacingAndGlyphs">Education</text>
+<text x="588.0" y="234" font-size="14" fill="#94A3B8" textLength="428.4" lengthAdjust="spacing">...................................................</text>
+<text x="1028.4" y="234" font-size="14" fill="#0F172A" textLength="117.6" lengthAdjust="spacingAndGlyphs">Integrated MCA</text>
+<text x="504" y="256" font-size="14" fill="#475569" textLength="50.4" lengthAdjust="spacingAndGlyphs">Status</text>
+<text x="562.8" y="256" font-size="14" fill="#94A3B8" textLength="319.2" lengthAdjust="spacing">......................................</text>
+<text x="894.0" y="256" font-size="14" fill="#0F172A" textLength="252.0" lengthAdjust="spacingAndGlyphs">Building · Shipping · Learning</text>
+<text x="504" y="278" font-size="14" fill="#475569" textLength="75.6" lengthAdjust="spacingAndGlyphs">ToolChain</text>
+<text x="588.0" y="278" font-size="14" fill="#94A3B8" textLength="327.6" lengthAdjust="spacing">.......................................</text>
+<text x="927.6" y="278" font-size="14" fill="#0F172A" textLength="218.4" lengthAdjust="spacingAndGlyphs">Antigravity · Git · GitHub</text>
+<text x="504" y="309" font-size="14" fill="#475569" textLength="75.6" lengthAdjust="spacingAndGlyphs">Core.Lang</text>
+<text x="588.0" y="309" font-size="14" fill="#94A3B8" textLength="210.0" lengthAdjust="spacing">.........................</text>
+<text x="818.4" y="309" font-size="14" fill="#0F172A" textLength="327.6" lengthAdjust="spacingAndGlyphs">TypeScript · JavaScript · Python · Java</text>
+<text x="504" y="331" font-size="14" fill="#475569" textLength="109.2" lengthAdjust="spacingAndGlyphs">Core.Frontend</text>
+<text x="621.6" y="331" font-size="14" fill="#94A3B8" textLength="210.0" lengthAdjust="spacing">.........................</text>
+<text x="852.0" y="331" font-size="14" fill="#0F172A" textLength="294.0" lengthAdjust="spacingAndGlyphs">React · Next.js · Vite · HTML · CSS</text>
+<text x="504" y="353" font-size="14" fill="#475569" textLength="100.8" lengthAdjust="spacingAndGlyphs">Core.Backend</text>
+<text x="613.2" y="353" font-size="14" fill="#94A3B8" textLength="235.2" lengthAdjust="spacing">............................</text>
+<text x="868.8" y="353" font-size="14" fill="#0F172A" textLength="277.2" lengthAdjust="spacingAndGlyphs">Bun · Node.js · Express · FastAPI</text>
+<text x="504" y="375" font-size="14" fill="#475569" textLength="109.2" lengthAdjust="spacingAndGlyphs">Core.Database</text>
+<text x="621.6" y="375" font-size="14" fill="#94A3B8" textLength="201.6" lengthAdjust="spacing">........................</text>
+<text x="835.2" y="375" font-size="14" fill="#0F172A" textLength="310.8" lengthAdjust="spacingAndGlyphs">PostgreSQL · MongoDB · MySQL · SQLite</text>
+<text x="504" y="397" font-size="14" fill="#475569" textLength="92.4" lengthAdjust="spacingAndGlyphs">Core.Engine</text>
+<text x="604.8" y="397" font-size="14" fill="#94A3B8" textLength="201.6" lengthAdjust="spacing">........................</text>
+<text x="826.8" y="397" font-size="14" fill="#0F172A" textLength="319.2" lengthAdjust="spacingAndGlyphs">Yjs · WebAssembly · ONNX · Web Workers</text>
+<text x="504" y="419" font-size="14" fill="#475569" textLength="84.0" lengthAdjust="spacingAndGlyphs">Core.Infra</text>
+<text x="596.4" y="419" font-size="14" fill="#94A3B8" textLength="243.6" lengthAdjust="spacing">.............................</text>
+<text x="852.0" y="419" font-size="14" fill="#0F172A" textLength="294.0" lengthAdjust="spacingAndGlyphs">Cloudflare · Vercel · Render · Neon</text>
+<text x="504" y="441" font-size="14" fill="#475569" textLength="100.8" lengthAdjust="spacingAndGlyphs">Core.Testing</text>
+<text x="613.2" y="441" font-size="14" fill="#94A3B8" textLength="134.4" lengthAdjust="spacing">................</text>
+<text x="768.0" y="441" font-size="14" fill="#0F172A" textLength="378.0" lengthAdjust="spacingAndGlyphs">Vitest · Playwright · Pytest · GitHub Actions</text>
+<text x="504" y="472" font-size="14" fill="#475569" textLength="75.6" lengthAdjust="spacingAndGlyphs">Grid.Mail</text>
+<text x="588.0" y="472" font-size="14" fill="#94A3B8" textLength="327.6" lengthAdjust="spacing">.......................................</text>
+<text x="927.6" y="472" font-size="14" fill="#0F172A" textLength="218.4" lengthAdjust="spacingAndGlyphs">guptachandan2690@gmail.com</text>
+<text x="504" y="494" font-size="14" fill="#475569" textLength="109.2" lengthAdjust="spacingAndGlyphs">Grid.LinkedIn</text>
+<text x="621.6" y="494" font-size="14" fill="#94A3B8" textLength="436.8" lengthAdjust="spacing">....................................................</text>
+<text x="1078.8" y="494" font-size="14" fill="#0F172A" textLength="67.2" lengthAdjust="spacingAndGlyphs">cgupta21</text>
+<text x="504" y="516" font-size="14" fill="#475569" textLength="92.4" lengthAdjust="spacingAndGlyphs">Grid.GitHub</text>
+<text x="604.8" y="516" font-size="14" fill="#94A3B8" textLength="369.6" lengthAdjust="spacing">............................................</text>
+<text x="986.4" y="516" font-size="14" fill="#0F172A" textLength="159.6" lengthAdjust="spacingAndGlyphs">github.com/cgupta21</text>
+<text x="504" y="538" font-size="14" fill="#475569" textLength="117.6" lengthAdjust="spacingAndGlyphs">Grid.Instagram</text>
+<text x="630.0" y="538" font-size="14" fill="#94A3B8" textLength="411.6" lengthAdjust="spacing">.................................................</text>
+<text x="1062.0" y="538" font-size="14" fill="#0F172A" textLength="84.0" lengthAdjust="spacingAndGlyphs">@cgupta.21</text>
 <text x="504" y="560" font-size="14" fill="#475569" textLength="109.2" lengthAdjust="spacingAndGlyphs">Grid.Facebook</text>
 <text x="621.6" y="560" font-size="14" fill="#94A3B8" textLength="394.8" lengthAdjust="spacing">...............................................</text>
 <text x="1028.4" y="560" font-size="14" fill="#0F172A" textLength="117.6" lengthAdjust="spacingAndGlyphs">guptachandan21</text>
