@@ -21,6 +21,10 @@
     Interested in software architecture, local-first systems, AI integration, and creating reliable applications that solve practical problems.
   </p>
 
+  <a href="https://chandangupta.pages.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-333333?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website">
+  </a>
+  &nbsp;
   <a href="https://github.com/cgupta21" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
   </a>
