@@ -110,9 +110,9 @@ Browser-based 3D open-world driving, flight, and exploration game set in a coast
 
 | Category | Technologies |
 |:---|:---|
-| **Programming** | `TypeScript` `JavaScript` `Python` `Java` |
+| **Programming** | `TypeScript` `JavaScript` `Python` `Java` `Go` |
 | **Frontend** | `React` `Next.js` `Vite` `HTML5` `CSS3` |
-| **Backend** | `Bun` `Node.js` `Express.js` `FastAPI` |
+| **Backend** | `Bun` `Node.js` `Express.js` `FastAPI` `Go` |
 | **Databases** | `PostgreSQL` `MongoDB` `MySQL` `SQLite` |
 | **AI & Browser Technologies** | `ONNX Runtime` `WebAssembly` `Web Workers` `Yjs` `Transformers.js` |
 | **Testing** | `Vitest` `Playwright` `Pytest` |
@@ -122,7 +122,7 @@ Browser-based 3D open-world driving, flight, and exploration game set in a coast
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,react,nextjs,vite,html,css,bun,nodejs,express,fastapi,postgres,mongodb,mysql,sqlite,wasm,vitest,cloudflare,vercel,githubactions,git,github,androidstudio&perline=9" alt="Tech Stack Icons">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,go,react,nextjs,vite,html,css,bun,nodejs,express,fastapi,postgres,mongodb,mysql,sqlite,wasm,vitest,cloudflare,vercel,githubactions,git,github,androidstudio&perline=9" alt="Tech Stack Icons">
 </p>
 
 </div>
