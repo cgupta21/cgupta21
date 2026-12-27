@@ -60,35 +60,42 @@
 
 ---
 
-### 02. LEXSIFT `Beta · v1.0.0-beta.6`
+### 02. CACHEX `Stable · v1.0.0`
+
+Redis-inspired in-memory key-value database built from scratch in **Go** (standard library only, zero external Go dependencies) featuring five binary-safe data types, indexed skip lists, concurrent TCP/TLS networking, RESP2 protocol, transactions, Pub/Sub, eight eviction policies, CRC32C AOF/snapshot crash recovery, and authenticated TLS primary-replica replication — paired with a real-time React/TypeScript administration dashboard. Verified at **678K+ GET ops/s** (pipelined), **1M keys**, and **1,000 simultaneous TCP connections** with zero leaked connections, plus green CI across Linux, Windows, Docker, `redis-cli` interop, and Playwright.
+
+- **Primary Technologies:** `Go` `React` `TypeScript` `RESP2` `TCP/IP` `TLS` `Docker` `GitHub Actions`
+- **Links:** [Source Code](https://github.com/cgupta21/cachex) · [Release v1.0.0](https://github.com/cgupta21/cachex/releases/tag/v1.0.0)
+
+### 03. LEXSIFT `Beta · v1.0.0-beta.6`
 
 Privacy-first, browser-based document extraction, OCR, and calibrated AI-text likelihood estimation running locally in Web Workers with explicit user consent and offline Cache Storage.
 
 - **Primary Technologies:** `TypeScript` `React` `Vite` `ONNX Runtime` `WebAssembly` `Transformers.js` `Web Workers` `Cloudflare Pages`
 - **Links:** [Source Code](https://github.com/cgupta21/lexsift) · [Live Demo](https://lexsift.pages.dev/)
 
-### 03. Gravipress `Production · v1.3.2`
+### 04. Gravipress `Production · v1.3.2`
 
 Browser-based file compression toolkit for PDF documents, raster images, native browser audio/video, batch processing, and lossless ZIP/GZIP archives with offline PWA support.
 
 - **Primary Technologies:** `JavaScript` `Web Workers` `WebCodecs` `pdf-lib` `fflate` `Cloudflare Pages`
 - **Links:** [Source Code](https://github.com/cgupta21/gravipress) · [Live Demo](https://gravipress.pages.dev/)
 
-### 04. Prismex `Stable · v1.0.2`
+### 05. Prismex `Stable · v1.0.2`
 
 Local-first universal file converter supporting images, documents, spreadsheets, data, audio, video, archives, fonts, and ebooks with runtime capability gating, layout-preserving DOCX-to-PDF conversion, batch ZIP export, and offline PWA functionality.
 
 - **Primary Technologies:** `TypeScript` `React` `Vite` `WebCodecs` `Vitest` `Playwright`
 - **Links:** [Source Code](https://github.com/cgupta21/prismex) · [Live Demo](https://prismex.pages.dev/)
 
-### 05. Arsenic `Stable`
+### 06. Arsenic `Stable`
 
 GitHub developer intelligence dashboard that transforms public GitHub REST and GraphQL activity into 365-day contribution analytics, repository health insights, side-by-side developer comparisons, and exportable PNG/PDF reports.
 
 - **Primary Technologies:** `TypeScript` `React` `Vite` `Node.js` `Express` `GitHub API` `Vercel`
 - **Links:** [Source Code](https://github.com/cgupta21/Arsenic) · [Live Demo](https://arsenic-rho.vercel.app)
 
-### 06. UNBOUND `Stable`
+### 07. UNBOUND `Stable`
 
 Browser-based 3D open-world driving, flight, and exploration game set in a coastal city featuring cars, motorcycles, helicopters, speedboats, missions, police pursuits, and persistent browser save progress.
 
