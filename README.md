@@ -67,35 +67,42 @@ Redis-inspired in-memory key-value database built from scratch in **Go** (standa
 - **Primary Technologies:** `Go` `React` `TypeScript` `RESP2` `TCP/IP` `TLS` `Docker` `GitHub Actions`
 - **Links:** [Source Code](https://github.com/cgupta21/cachex) · [Release v1.0.0](https://github.com/cgupta21/cachex/releases/tag/v1.0.0)
 
-### 03. LEXSIFT `Beta · v1.0.0-beta.6`
+### 03. TENSORIX `Stable · v1.0.0`
+
+CPU-first deep learning framework built from scratch in **Python and NumPy** (sole core runtime dependency) featuring a NumPy-backed tensor engine, custom reverse-mode autograd with iterative topological traversal, neural network modules, CNNs, normalization, dropout, optimizers, safe JSON+NPZ serialization (`allow_pickle=False`), a bounded FastAPI worker backend, and Docker packaging — paired with a **12-workspace React/TypeScript visual laboratory**. Verified on the official 10,000-image MNIST test set at **98.84% CNN accuracy** (**9,098 trainable parameters**) and **98.35% Dense MLP accuracy** with `0.000e+00` reload difference, plus **8/8 passing CI jobs** across Linux, Windows, packaging, security audits, Playwright (Chromium/Firefox/WebKit), and Docker restart persistence.
+
+- **Primary Technologies:** `Python` `NumPy` `FastAPI` `React` `TypeScript` `SQLite` `Docker` `GitHub Actions`
+- **Links:** [Source Code](https://github.com/cgupta21/tensorix) · [Release v1.0.0](https://github.com/cgupta21/tensorix/releases/tag/v1.0.0)
+
+### 04. LEXSIFT `Beta · v1.0.0-beta.6`
 
 Privacy-first, browser-based document extraction, OCR, and calibrated AI-text likelihood estimation running locally in Web Workers with explicit user consent and offline Cache Storage.
 
 - **Primary Technologies:** `TypeScript` `React` `Vite` `ONNX Runtime` `WebAssembly` `Transformers.js` `Web Workers` `Cloudflare Pages`
 - **Links:** [Source Code](https://github.com/cgupta21/lexsift) · [Live Demo](https://lexsift.pages.dev/)
 
-### 04. Gravipress `Production · v1.3.2`
+### 05. Gravipress `Production · v1.3.2`
 
 Browser-based file compression toolkit for PDF documents, raster images, native browser audio/video, batch processing, and lossless ZIP/GZIP archives with offline PWA support.
 
 - **Primary Technologies:** `JavaScript` `Web Workers` `WebCodecs` `pdf-lib` `fflate` `Cloudflare Pages`
 - **Links:** [Source Code](https://github.com/cgupta21/gravipress) · [Live Demo](https://gravipress.pages.dev/)
 
-### 05. Prismex `Stable · v1.0.2`
+### 06. Prismex `Stable · v1.0.2`
 
 Local-first universal file converter supporting images, documents, spreadsheets, data, audio, video, archives, fonts, and ebooks with runtime capability gating, layout-preserving DOCX-to-PDF conversion, batch ZIP export, and offline PWA functionality.
 
 - **Primary Technologies:** `TypeScript` `React` `Vite` `WebCodecs` `Vitest` `Playwright`
 - **Links:** [Source Code](https://github.com/cgupta21/prismex) · [Live Demo](https://prismex.pages.dev/)
 
-### 06. Arsenic `Stable`
+### 07. Arsenic `Stable`
 
 GitHub developer intelligence dashboard that transforms public GitHub REST and GraphQL activity into 365-day contribution analytics, repository health insights, side-by-side developer comparisons, and exportable PNG/PDF reports.
 
 - **Primary Technologies:** `TypeScript` `React` `Vite` `Node.js` `Express` `GitHub API` `Vercel`
 - **Links:** [Source Code](https://github.com/cgupta21/Arsenic) · [Live Demo](https://arsenic-rho.vercel.app)
 
-### 07. UNBOUND `Stable`
+### 08. UNBOUND `Stable`
 
 Browser-based 3D open-world driving, flight, and exploration game set in a coastal city featuring cars, motorcycles, helicopters, speedboats, missions, police pursuits, and persistent browser save progress.
 
@@ -114,9 +121,9 @@ Browser-based 3D open-world driving, flight, and exploration game set in a coast
 | **Frontend** | `React` `Next.js` `Vite` `HTML5` `CSS3` |
 | **Backend** | `Bun` `Node.js` `Express.js` `FastAPI` `Go` |
 | **Databases** | `PostgreSQL` `MongoDB` `MySQL` `SQLite` |
-| **AI & Browser Technologies** | `ONNX Runtime` `WebAssembly` `Web Workers` `Yjs` `Transformers.js` |
+| **AI & Browser Technologies** | `NumPy` `ONNX Runtime` `WebAssembly` `Web Workers` `Yjs` `Transformers.js` |
 | **Testing** | `Vitest` `Playwright` `Pytest` |
-| **Cloud & Deployment** | `Cloudflare Pages` `Vercel` `Render` `Neon` `GitHub Actions` |
+| **Cloud & Deployment** | `Docker` `Cloudflare Pages` `Vercel` `Render` `Neon` `GitHub Actions` |
 | **Development Tools** | `Git` `GitHub` `Antigravity` `Android Studio` |
 
 <br>
