@@ -53,7 +53,7 @@
 
 ### 01. Coherence — Flagship Project `Pre-release · v0.2.1`
 
-> **Real-time, offline-first collaborative workspace** featuring CRDT synchronization across rich documents, quick notes, code workspaces, presentations, and spreadsheets, paired with persistent per-document chat. Combines a Next.js client with a Bun and PostgreSQL sync server using Yjs CRDTs, IndexedDB offline drafts, and revision-specific durable persistence.
+> **Real-time, offline-first collaborative workspace** featuring CRDT synchronization across rich documents, quick notes, code workspaces, presentations, and spreadsheets, paired with temporary per-document session chat. Combines a Next.js client with a Bun and PostgreSQL sync server using Yjs CRDTs, IndexedDB offline drafts, and revision-specific durable persistence.
 
 - **Primary Technologies:** `Next.js` `React` `TypeScript` `Yjs` `Bun` `PostgreSQL` `Vercel` `Render` `Neon`
 - **Links:** [Source Code](https://github.com/cgupta21/coherence) · [Live Demo](https://coherence-dev.vercel.app)
